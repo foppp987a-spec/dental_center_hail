@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>عن المركز</title>
+
+  <!-- استدعاء خط Tajawal من جوجل -->
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Tajawal', sans-serif; /* تطبيق الخط */
+      background: linear-gradient(to bottom, #e6f4fa, #ffffff); /* أزرق فاتح مع أبيض */
+      color: #00334d;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .about-container {
+      max-width: 900px;
+      margin: auto;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .about-img {
+      width: 100%;
+      height: 400px; /* 👈 كبرنا الصورة */
+      overflow: hidden;
+    }
+
+    .about-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* 👈 قص مثل القصة */
+      object-position: center center; /* يركز الصورة بالوسط */
+      display: block;
+    }
+
+    .about-text {
+      padding: 30px;
+      text-align: right;
+    }
+
+    .about-text h2 {
+      font-size: 30px;
+      margin-bottom: 20px;
+      color: #004d80;
+      font-weight: 700;
+    }
+
+    .about-text p {
+      font-size: 18px;
+      line-height: 1.9;
+      margin-bottom: 20px;
+      font-weight: 400;
+    }
+
+    .about-text ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 25px 0;
+    }
+
+    .about-text ul li {
+      font-size: 17px;
+      margin-bottom: 12px;
+      position: relative;
+      padding-right: 22px;
+    }
+
+    .about-text ul li::before {
+      content: "✔";
+      position: absolute;
+      right: 0;
+      color: #0077b6;
+      font-weight: bold;
+    }
+
+    .about-text h3 {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 15px;
+      color: #004d80;
+    }
+
+    .back-btn {
+      margin: 20px 0;
+      padding: 10px 20px; /* 👈 صغرنا الزر شوي */
+      background: #0077b6;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      display: inline-block;
+      transition: 0.3s;
+      font-size: 16px; /* 👈 صغرنا الخط */
+    }
+
+    .back-btn:hover {
+      background: #005f80;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="about-container">
+    <!-- صورة المركز -->
+    <div class="about-img">
+      <img src="images/clinic.jpg" alt="صورة من داخل المركز">
+    </div>
+
+    <!-- النص -->
+    <div class="about-text">
+      <h2>من نحن</h2>
+      <p>مركز طب الأسنان بحائل يُعتبر من المراكز المتقدمة في المنطقة، حيث يجمع بين الخدمات العلاجية المتخصصة وبرامج التدريب الأكاديمي المعتمدة.      </p>
+
+      <ul>
+        <li>حاصل على شهادة الاعتماد من المركز السعودي لاعتماد المنشآت الصحية (سباهي) كأول مركز طبي في منطقة حائل يحقق هذا الإنجاز.</li>
+        <li>معتمد من الهيئة السعودية للتخصصات الصحية كمركز تدريبي مشترك لبرنامج البورد السعودي لعلاج الجذور وعصب الأسنان.</li>
+        <li>يضم نخبة من الأطباء والاستشاريين في مختلف تخصصات طب الأسنان.</li>
+        <li>مجهز بأحدث الأجهزة الطبية والميكروسكوبات المتطورة وفق أعلى معايير الجودة والسلامة.</li>
+        <li>يقدم خدمات متكاملة تشمل: علاج العصب والجذور، تقويم الأسنان، علاج اللثة، جراحة الفم، التركيبات، وطب أسنان الأطفال.</li>
+      </ul>
+
+      <h3>🎯 رسالتنا</h3>
+      <p>
+        الارتقاء بمستوى صحة الفم والأسنان في المنطقة من خلال خدمات علاجية عالية الجودة،
+        وبرامج تدريبية متخصصة تواكب التطور الطبي العالمي، مع التزامنا الدائم بمعايير السلامة وثقة المراجعين.
+      </p>
+
+      <a href="index.html" class="back-btn">العودة للصفحة الرئيسية</a>
+    </div>
+  </div>
+
+</body>
+</html>
